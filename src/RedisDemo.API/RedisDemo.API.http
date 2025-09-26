@@ -1,0 +1,22 @@
+@host = http://localhost:5015
+
+// Get All Courses
+GET {{host}}/courses
+
+###
+
+// Get Course By ID
+@id_to_get = 1
+GET {{host}}/courses/{{id_to_get}}
+Accept: application/json
+
+###
+
+// Update Course
+@id_to_update = 1
+PUT {{host}}/courses/{{id_to_update}}
+Content-Type: application/json
+{
+  "id": 1,
+  "name": "Updated_Course_Name"
+}
